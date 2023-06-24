@@ -1,5 +1,3 @@
-# Creating a Sprite
-
 ## What is a Sprite
 
 ## Using the `Sprite` class

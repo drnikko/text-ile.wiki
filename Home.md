@@ -1,6 +1,6 @@
 Welcome to the text-ile wiki!
 
 ## features
-- [receipt set visualization and printing](../Multilayer%20Visualization.md)
+- [[Receipt Set Visualization and Printing|Multilayer Visualization]]
 - [[Random Printer]]
 - [[Multilayer Visualization]]
